@@ -31,6 +31,24 @@ Convert jokes to katakana. However, English cannot be converted.
 名前：xryuseix
 ```
 
+## Command : katakana_hide
+### Description
+Convert jokes to katakana. However, English cannot be converted.
+AND THE RESULT IS ONLY VISIBLE TO YOU.
+
+### Usage
+```
+/katakana_hide DajareText
+```
+
+### Exsample Output
+```
+Katakana_hide : OK
+コマンド：/katakana_hide
+ダジャレ：片仮名
+読み：カタカナ
+```
+
 ## Command : talk
 ### Description
 It is not a joke. Sentences are judged as conversational sentences.
@@ -42,7 +60,21 @@ It is not a joke. Sentences are judged as conversational sentences.
 
 ### Exsample Output
 ```
+
 コマンド：/talk
 テキスト：布団が吹っ飛んだ
 名前：xryuseix
+```
+## Command : list
+### Description
+Show URL of this page.
+
+### Usage
+```
+/list
+```
+
+### Exsample Output
+```
+https://github.com/rits-dajare/GASapps/wiki/Slack-Slash-Commands
 ```
