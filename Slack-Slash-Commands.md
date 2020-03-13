@@ -101,6 +101,7 @@ include_sensitive：false
 ### Description
 Check your grades.
 You cannot see other people's grades.
+(If you set the command to "grade_with_tweet", you can tweet with it.)
 
 ### Usage
 ```
