@@ -78,3 +78,21 @@ Show URL of this page.
 ```
 https://github.com/rits-dajare/GASapps/wiki/Slack-Slash-Commands
 ```
+
+## Command : info
+### Description
+Display the api-judgment result.
+
+### Usage
+```
+/info DajareText
+```
+
+### Exsample Output
+```
+ダジャレ：布団が吹っ飛んだ
+片仮名：フトンガフツトンダ
+is_joke：true
+evaluate：3.4990681162552164
+include_sensitive：false
+```
