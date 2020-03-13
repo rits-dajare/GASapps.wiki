@@ -96,3 +96,24 @@ is_joke：true
 evaluate：3.4990681162552164
 include_sensitive：false
 ```
+
+## Command : grade
+### Description
+Check your grades.
+You cannot see other people's grades.
+
+### Usage
+```
+/grade
+```
+
+### Exsample Output
+```
+xryuseixさんのダジャレ成績
+週間ダジャレ数：12
+週間GPA：1.2
+月間ダジャレ数：234
+月間GPA：2.3
+半期間ダジャレ数：3456
+半期間GPA：4.5
+```
