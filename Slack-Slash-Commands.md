@@ -11,7 +11,7 @@ Even if it is not judged as a joke, the joke is forcibly evaluated and posted on
 ```
 コマンド：/force
 ダジャレ：布団が吹っ飛んだ
-名前：xryuseix
+名前：○○○○
 ```
 
 ## Command : katakana
@@ -28,7 +28,7 @@ Convert jokes to katakana. However, English cannot be converted.
 コマンド：/katakana
 ダジャレ：片仮名
 読み：カタカナ
-名前：xryuseix
+名前：○○○○
 ```
 
 ## Command : katakana_hide
@@ -63,7 +63,7 @@ It is not a joke. Sentences are judged as conversational sentences.
 
 コマンド：/talk
 テキスト：布団が吹っ飛んだ
-名前：xryuseix
+名前：○○○○
 ```
 ## Command : list
 ### Description
@@ -110,7 +110,7 @@ You cannot see other people's grades.
 
 ### Exsample Output
 ```
-xryuseixさんのダジャレ成績
+○○○○さんのダジャレ成績
 週間ダジャレ数：12
 週間GPA：1.2
 月間ダジャレ数：234
