@@ -118,3 +118,40 @@ You cannot see other people's grades.
 半期間ダジャレ数：3456
 半期間GPA：4.5
 ```
+
+## Command : user(Beta)
+### Description
+Give you your user SlackID.
+
+### Usage
+```
+/user
+```
+
+### Exsample Output
+```
+SlackId : XXXXXX
+```
+
+## Command : welcome
+### Description
+Posting a welcome message.
+
+### Usage
+```
+/welcome
+```
+
+### Exsample Output
+```
+こんにちは！ようこそ立命館ダジャレサークルへ！
+このワークスペースの使い方を説明します。
+主なチャンネル
+#general
+全体への連絡用チャンネルです。まず、ここで所属の学部・学科と名前など、簡単な自己紹介をしましょう。
+#random
+雑談用チャンネルです。
+...
+...
+...
+```
