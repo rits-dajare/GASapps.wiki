@@ -136,15 +136,16 @@ SlackId : XXXXXX
 ## Command : welcome
 ### Description
 Posting a welcome message.
+Giving a user ID gives the user a mension.
 
 ### Usage
 ```
-/welcome
+/welcome (user ID)
 ```
 
 ### Exsample Output
 ```
-こんにちは！ようこそ立命館ダジャレサークルへ！
+こんにちは！XXXさん、ようこそ立命館ダジャレサークルへ！
 このワークスペースの使い方を説明します。
 主なチャンネル
 #general
